@@ -1,0 +1,40 @@
+MAIN
+
+As a user I want to see my accuracy as I am playing the game
+
+As a user I want to see my score when the game is over
+
+As a user I want to see my WPM (Words Per Minute) as I am playing the game
+
+As a user I want to have the option to play again once the game is over
+
+As a user I want to see whether I passed the accuracy threshold or not
+
+As a user I want to see the letters I inputted incorrectly as I am playing the game
+
+As a user I want to see the letters I inputted correctly as I am playing the game
+
+As a user I want a input field to type the letters/words while playing
+
+As a user I want a difficulty setting to play either on easy, normal, or hard mode
+
+As a user I want to see the time left to see how much I have left
+
+As a user I want to see the highlighted letter to see which letter i am at to type
+
+As a user I want to see the instructions above the page to see how the game works and to play
+
+As a user I want my high score to be saved to play again and compare while the website is still running, it will be deleted after
+
+
+EXTRAS
+
+As a user I want to enable dark or light mode
+
+As a user I want happy animations when typing correctly or sad animation if I inputted the letter incorrectly
+
+As a user I want to play arcade mode, where letters are upside down or moving around
+
+As a user I want to add achievement mode where I can complete challenging tasks
+
+As a user I want to play reverse words/sentence mode where words are reversed and are challenging

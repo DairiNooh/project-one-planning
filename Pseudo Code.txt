@@ -1,0 +1,42 @@
+WHEN THE WEBSITE LOADS
+
+Display the nav bar on top
+Display the instructions below the nav bar
+Display the time and score below the instruction on the right side
+Keep the mode as light mode
+Display button to begin the game
+
+const sentences ['Sentences will go here']
+
+Function loadSentences()
+{
+	Get a random sentences from the array sentences
+	Split the sentences into individual letters
+	give each letter span so that it may be highlighted
+	Display the letter
+}
+
+Function startTimer()
+{
+	Get the difficulty from the argument
+	Set the amount of time based on the difficulty
+	Decrease the time every second
+	Check condition of time hits 0 end the game
+}
+
+Event inputFieldUpdate()
+{
+	Compare the letter to the actual letter in the array
+	Set the color of the letter as either correct or false (red/green)
+	Update the accuracy and WPM based on true or false (This will be conditional)
+}
+
+Function resetGame()
+{
+	Reset the timer
+	Reset the current score
+	Reset the accuracy
+	Reset the WPM
+	clear the input field of any strings and numbers and chars
+	
+}
